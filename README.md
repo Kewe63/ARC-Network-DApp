@@ -1,4 +1,4 @@
-# ARC Network DApp
+# ADEX Network DApp
 
 ---
 
@@ -10,7 +10,7 @@
 
 ---
 
-A Decentralized Application (DApp) developed for the ARC Network. This application is designed to deploy, manage, and interact with the ArcToken smart contract on the Ethereum network.
+A Decentralized Application (DApp) developed for the ADEX Network. This application is designed to deploy, manage, and interact with the ArcToken smart contract on the Ethereum network.
 
 ## Features
 
@@ -91,5 +91,5 @@ For questions, use GitHub Issues.
 
 ---
 
-- Built with ❤️ for the ARC NETWORK community.
+- Built with ❤️ for the ADEX NETWORK community.
 

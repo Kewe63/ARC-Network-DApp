@@ -22,7 +22,7 @@ export default function Header() {
     <header className="header">
       <div className="header-logo">
         <span className="header-dot" />
-        ARC Network DApp
+        ADEX Network DApp
       </div>
       <nav className="header-nav">
         <a href={FAUCET_URL} target="_blank" rel="noreferrer">{t('faucet')}</a>
