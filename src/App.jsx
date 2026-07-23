@@ -9,6 +9,9 @@ import AgentPanel             from './components/AgentPanel'
 import JobsPanel              from './components/JobsPanel'
 import TransactionHistory     from './components/TransactionHistory'
 import StatusBar              from './components/StatusBar'
+import SwapPanel              from './components/SwapPanel'
+import BridgePanel            from './components/BridgePanel'
+import SendPanel              from './components/SendPanel'
 import MatrixRain             from './components/MatrixRain'
 import TerminalLog            from './components/TerminalLog'
 import './App.css'
@@ -59,6 +62,24 @@ export default function App() {
             <JobsPanel
               signer={wallet.signer}
               address={wallet.address}
+              setStatus={proxySetStatus}
+              addToHistory={proxyAddToHistory}
+            />
+            <SendPanel
+              signer={wallet.signer}
+              onRefreshBalance={() => wallet.refreshBalance(wallet.provider, wallet.address)}
+              setStatus={proxySetStatus}
+              addToHistory={proxyAddToHistory}
+            />
+            <BridgePanel
+              signer={wallet.signer}
+              onRefreshBalance={() => wallet.refreshBalance(wallet.provider, wallet.address)}
+              setStatus={proxySetStatus}
+              addToHistory={proxyAddToHistory}
+            />
+            <SwapPanel
+              signer={wallet.signer}
+              onRefreshBalance={() => wallet.refreshBalance(wallet.provider, wallet.address)}
               setStatus={proxySetStatus}
               addToHistory={proxyAddToHistory}
             />
